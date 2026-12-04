@@ -50,4 +50,4 @@ This note describes historical and current statistical regime characteristics on
 
 ---
 
-*Generated automatically by the regime-detection-agent pipeline on 2026-12-03 21:17 UTC. Universe: SPY + XLY, XLP, XLE, XLF, XLV, XLI, XLB, XLK, XLU. This note is end-of-day, backward-looking, and not investment advice.*
+*Generated automatically by the regime-detection-agent pipeline on 2026-12-04 10:53 UTC. Universe: SPY + XLY, XLP, XLE, XLF, XLV, XLI, XLB, XLK, XLU. This note is end-of-day, backward-looking, and not investment advice.*
