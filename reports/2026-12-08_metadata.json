@@ -1,0 +1,77 @@
+{
+  "run_date": "2026-12-08",
+  "current_regime": 2,
+  "n_states": 4,
+  "regime_stats": {
+    "0": {
+      "n_days": 1464,
+      "share_of_days": 0.35422211468666825,
+      "ann_return": 0.22209307757014413,
+      "ann_vol": 0.10024565156964307,
+      "sharpe": 2.2154883936870893,
+      "max_drawdown": -0.09974304960345393,
+      "skew": -0.45919067472717406,
+      "kurtosis": 1.8206337338749403,
+      "n_episodes": 13,
+      "avg_episode_days": 112.61538461538461
+    },
+    "1": {
+      "n_days": 1333,
+      "share_of_days": 0.32252601016210986,
+      "ann_return": 0.14273489746905083,
+      "ann_vol": 0.12159563302405267,
+      "sharpe": 1.1738488786091243,
+      "max_drawdown": -0.09686986718967194,
+      "skew": -0.2705605348925901,
+      "kurtosis": 1.0512863548233025,
+      "n_episodes": 10,
+      "avg_episode_days": 133.3
+    },
+    "2": {
+      "n_days": 1036,
+      "share_of_days": 0.25066537624001933,
+      "ann_return": 0.012863307107436325,
+      "ann_vol": 0.21978967057568874,
+      "sharpe": 0.05852553067550371,
+      "max_drawdown": -0.2740733886596076,
+      "skew": 0.13566165989751588,
+      "kurtosis": 4.088988404404854,
+      "n_episodes": 15,
+      "avg_episode_days": 69.06666666666666
+    },
+    "3": {
+      "n_days": 300,
+      "share_of_days": 0.07258649891120252,
+      "ann_return": 0.3233732494579319,
+      "ann_vol": 0.3424155469812733,
+      "sharpe": 0.9443883384057242,
+      "max_drawdown": -0.2502887845173345,
+      "skew": -0.5761814820915044,
+      "kurtosis": 5.562560657812721,
+      "n_episodes": 4,
+      "avg_episode_days": 75.0
+    }
+  },
+  "separation_pvalue": 0.17480320553469977,
+  "flags": [],
+  "method_agreement": {
+    "hmm_vs_gmm": 0.13210742801838857,
+    "hmm_vs_kmeans": 0.8686184369707235
+  },
+  "event_check": [
+    {
+      "event_date": "2020-02-19",
+      "event_label": "COVID crash onset",
+      "nearest_trading_day": "2020-02-19",
+      "regime": 0
+    },
+    {
+      "event_date": "2022-01-01",
+      "event_label": "2022 rate-hike selloff",
+      "nearest_trading_day": "2021-12-31",
+      "regime": 2
+    }
+  ],
+  "analyst_source": "deterministic",
+  "errors": []
+}
