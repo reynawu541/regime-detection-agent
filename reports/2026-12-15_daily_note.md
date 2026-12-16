@@ -1,6 +1,6 @@
 # Daily market regime research note — 2026-12-15
 
-**Current regime: 2 (elevated) -- annualized vol 22.2%, Sharpe -0.00, historically 24% of trading days.**
+**Current regime: 2 (elevated) -- annualized vol 20.9%, Sharpe -0.01, historically 24% of trading days.**
 
 ## Current regime
 
@@ -10,25 +10,25 @@
 
 ## Regime comparison
 
-regime 0 (calm): ann. return 21.4%, ann. vol 10.1%, Sharpe 2.12, max drawdown -10.0%, 36% of days; regime 1 (moderate): ann. return 15.1%, ann. vol 12.1%, Sharpe 1.25, max drawdown -9.7%, 33% of days; regime 2 (elevated): ann. return -0.1%, ann. vol 22.2%, Sharpe -0.00, max drawdown -27.4%, 24% of days; regime 3 (crisis-like): ann. return 31.6%, ann. vol 34.3%, Sharpe 0.92, max drawdown -25.0%, 7% of days
+regime 0 (calm): ann. return 22.5%, ann. vol 10.0%, Sharpe 2.25, max drawdown -10.0%, 35% of days; regime 1 (moderate): ann. return 14.4%, ann. vol 12.1%, Sharpe 1.19, max drawdown -9.8%, 33% of days; regime 2 (elevated): ann. return -0.2%, ann. vol 20.9%, Sharpe -0.01, max drawdown -28.7%, 24% of days; regime 3 (crisis-like): ann. return 28.4%, ann. vol 35.4%, Sharpe 0.80, max drawdown -32.3%, 8% of days
 
 ## Regime statistics
 
 |   regime |   n_days | share_of_days   | ann_return   | ann_vol   |   sharpe | max_drawdown   |   skew |   kurtosis |   n_episodes |   avg_episode_days |
 |---------:|---------:|:----------------|:-------------|:----------|---------:|:---------------|-------:|-----------:|-------------:|-------------------:|
-|        0 |     1479 | 35.7%           | 21.4%        | 10.1%     |     2.12 | -10.0%         |  -0.52 |       2.07 |           15 |             98.6   |
-|        1 |     1350 | 32.6%           | 15.1%        | 12.1%     |     1.25 | -9.7%          |  -0.28 |       1.06 |           11 |            122.727 |
-|        2 |     1010 | 24.4%           | -0.1%        | 22.2%     |    -0    | -27.4%         |   0.15 |       3.99 |           16 |             63.125 |
-|        3 |      299 | 7.2%            | 31.6%        | 34.3%     |     0.92 | -25.0%         |  -0.57 |       5.54 |            4 |             74.75  |
+|        0 |     1458 | 35.2%           | 22.5%        | 10.0%     |     2.25 | -10.0%         |  -0.46 |       1.84 |           13 |           112.154  |
+|        1 |     1352 | 32.7%           | 14.4%        | 12.1%     |     1.19 | -9.8%          |  -0.27 |       1.07 |           10 |           135.2    |
+|        2 |      993 | 24.0%           | -0.2%        | 20.9%     |    -0.01 | -28.7%         |  -0.27 |       1.43 |           15 |            66.2    |
+|        3 |      334 | 8.1%            | 28.4%        | 35.4%     |     0.8  | -32.3%         |  -0.2  |       5.32 |            6 |            55.6667 |
 
 ![Benchmark price shaded by detected regime](2026-12-15_regime_timeline.png)
 
 ## Per-regime notes
 
-- **Regime 0**: Calm regime: 15 distinct episodes historically, averaging 99 trading days each.
-- **Regime 1**: Moderate regime: 11 distinct episodes historically, averaging 123 trading days each.
-- **Regime 2**: Elevated regime: 16 distinct episodes historically, averaging 63 trading days each.
-- **Regime 3**: Crisis-like regime: 4 distinct episodes historically, averaging 75 trading days each.
+- **Regime 0**: Calm regime: 13 distinct episodes historically, averaging 112 trading days each.
+- **Regime 1**: Moderate regime: 10 distinct episodes historically, averaging 135 trading days each.
+- **Regime 2**: Elevated regime: 15 distinct episodes historically, averaging 66 trading days each.
+- **Regime 3**: Crisis-like regime: 6 distinct episodes historically, averaging 56 trading days each.
 
 ## Method cross-check
 
@@ -42,7 +42,7 @@ regime 0 (calm): ann. return 21.4%, ann. vol 10.1%, Sharpe 2.12, max drawdown -1
 
 ## Caveats
 
-Regime separation by mean return is not statistically significant (ANOVA p=0.16); regimes here primarily separate volatility, correlation-breakdown and liquidity behavior, not average forward returns. Cross-method label agreement: HMM vs GMM 97%, HMM vs KMeans 87%.
+Regime separation by mean return is not statistically significant (ANOVA p=0.17); regimes here primarily separate volatility, correlation-breakdown and liquidity behavior, not average forward returns. Cross-method label agreement: HMM vs GMM 97%, HMM vs KMeans 87%.
 
 ## Outlook
 
@@ -50,4 +50,4 @@ This note describes historical and current statistical regime characteristics on
 
 ---
 
-*Generated automatically by the regime-detection-agent pipeline on 2026-12-15 15:54 UTC. Universe: SPY + XLY, XLP, XLE, XLF, XLV, XLI, XLB, XLK, XLU. This note is end-of-day, backward-looking, and not investment advice.*
+*Generated automatically by the regime-detection-agent pipeline on 2026-12-16 09:42 UTC. Universe: SPY + XLY, XLP, XLE, XLF, XLV, XLI, XLB, XLK, XLU. This note is end-of-day, backward-looking, and not investment advice.*
