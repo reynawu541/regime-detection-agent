@@ -1,0 +1,53 @@
+# Daily market regime research note — 2026-12-18
+
+**Current regime: 2 (elevated) -- annualized vol 21.0%, Sharpe 0.04, historically 24% of trading days.**
+
+## Current regime
+
+- Regime **2** of 4 (states are numbered 0 = calmest ... 3 = most turbulent)
+- Model: Gaussian HMM (`hmmlearn`), state count chosen by BIC over candidates [2, 3, 4]
+- Analyst narrative source: deterministic
+
+## Regime comparison
+
+regime 0 (calm): ann. return 22.5%, ann. vol 10.0%, Sharpe 2.25, max drawdown -10.0%, 35% of days; regime 1 (moderate): ann. return 14.4%, ann. vol 12.1%, Sharpe 1.19, max drawdown -9.8%, 33% of days; regime 2 (elevated): ann. return 0.9%, ann. vol 21.0%, Sharpe 0.04, max drawdown -28.7%, 24% of days; regime 3 (crisis-like): ann. return 28.4%, ann. vol 35.4%, Sharpe 0.80, max drawdown -32.3%, 8% of days
+
+## Regime statistics
+
+|   regime |   n_days | share_of_days   | ann_return   | ann_vol   |   sharpe | max_drawdown   |   skew |   kurtosis |   n_episodes |   avg_episode_days |
+|---------:|---------:|:----------------|:-------------|:----------|---------:|:---------------|-------:|-----------:|-------------:|-------------------:|
+|        0 |     1458 | 35.2%           | 22.5%        | 10.0%     |     2.25 | -10.0%         |  -0.46 |       1.84 |           13 |           112.154  |
+|        1 |     1352 | 32.6%           | 14.4%        | 12.1%     |     1.19 | -9.8%          |  -0.27 |       1.07 |           10 |           135.2    |
+|        2 |      997 | 24.1%           | 0.9%         | 21.0%     |     0.04 | -28.7%         |  -0.26 |       1.41 |           15 |            66.4667 |
+|        3 |      334 | 8.1%            | 28.4%        | 35.4%     |     0.8  | -32.3%         |  -0.2  |       5.32 |            6 |            55.6667 |
+
+![Benchmark price shaded by detected regime](2026-12-18_regime_timeline.png)
+
+## Per-regime notes
+
+- **Regime 0**: Calm regime: 13 distinct episodes historically, averaging 112 trading days each.
+- **Regime 1**: Moderate regime: 10 distinct episodes historically, averaging 135 trading days each.
+- **Regime 2**: Elevated regime: 15 distinct episodes historically, averaging 66 trading days each.
+- **Regime 3**: Crisis-like regime: 6 distinct episodes historically, averaging 56 trading days each.
+
+## Method cross-check
+
+- HMM vs GMM label agreement: 97%
+- HMM vs KMeans label agreement: 87%
+
+## Historical event sanity check
+
+- COVID crash onset (2020-02-19): nearest trading day 2020-02-19 was regime 0
+- 2022 rate-hike selloff (2022-01-01): nearest trading day 2021-12-31 was regime 2
+
+## Caveats
+
+Regime separation by mean return is not statistically significant (ANOVA p=0.20); regimes here primarily separate volatility, correlation-breakdown and liquidity behavior, not average forward returns. Cross-method label agreement: HMM vs GMM 97%, HMM vs KMeans 87%.
+
+## Outlook
+
+This note describes historical and current statistical regime characteristics only. It is not investment advice and does not predict future returns.
+
+---
+
+*Generated automatically by the regime-detection-agent pipeline on 2026-12-19 01:00 UTC. Universe: SPY + XLY, XLP, XLE, XLF, XLV, XLI, XLB, XLK, XLU. This note is end-of-day, backward-looking, and not investment advice.*

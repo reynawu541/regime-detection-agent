@@ -1,0 +1,79 @@
+{
+  "run_date": "2026-12-18",
+  "current_regime": 2,
+  "n_states": 4,
+  "regime_stats": {
+    "0": {
+      "n_days": 1458,
+      "share_of_days": 0.3520888674233277,
+      "ann_return": 0.22492822795757855,
+      "ann_vol": 0.10018128378867178,
+      "sharpe": 2.245212074064206,
+      "max_drawdown": -0.0997430426845477,
+      "skew": -0.46088265728457445,
+      "kurtosis": 1.8422428785800953,
+      "n_episodes": 13,
+      "avg_episode_days": 112.15384615384616
+    },
+    "1": {
+      "n_days": 1352,
+      "share_of_days": 0.32649118570393626,
+      "ann_return": 0.14436037224174683,
+      "ann_vol": 0.12110862060857866,
+      "sharpe": 1.1919908881492218,
+      "max_drawdown": -0.0979517406508954,
+      "skew": -0.27450784046133775,
+      "kurtosis": 1.0706266969731735,
+      "n_episodes": 10,
+      "avg_episode_days": 135.2
+    },
+    "2": {
+      "n_days": 997,
+      "share_of_days": 0.24076310070031393,
+      "ann_return": 0.00929041470588824,
+      "ann_vol": 0.20991115057386772,
+      "sharpe": 0.044258795592752205,
+      "max_drawdown": -0.2865460803363714,
+      "skew": -0.2602995412566823,
+      "kurtosis": 1.4131681268239236,
+      "n_episodes": 15,
+      "avg_episode_days": 66.46666666666667
+    },
+    "3": {
+      "n_days": 334,
+      "share_of_days": 0.08065684617242212,
+      "ann_return": 0.28362470969566783,
+      "ann_vol": 0.3541423046057843,
+      "sharpe": 0.800877799706495,
+      "max_drawdown": -0.3230560227917004,
+      "skew": -0.2043491080981773,
+      "kurtosis": 5.323868619899958,
+      "n_episodes": 6,
+      "avg_episode_days": 55.666666666666664
+    }
+  },
+  "separation_pvalue": 0.2005208190049745,
+  "flags": [],
+  "method_agreement": {
+    "hmm_vs_gmm": 0.9722289302100942,
+    "hmm_vs_kmeans": 0.867181840135233
+  },
+  "event_check": [
+    {
+      "event_date": "2020-02-19",
+      "event_label": "COVID crash onset",
+      "nearest_trading_day": "2020-02-19",
+      "regime": 0
+    },
+    {
+      "event_date": "2022-01-01",
+      "event_label": "2022 rate-hike selloff",
+      "nearest_trading_day": "2021-12-31",
+      "regime": 2
+    }
+  ],
+  "analyst_source": "deterministic",
+  "errors": [
+    "fred_DGS10_failed: Unable to read URL: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10\nResponse Text:\nb'<HTML><HEAD>\\n<TITLE>Access Denied</TITLE>\\n</HEAD><BODY>\\n<H1>Access Denied</H1>\\n \\nYou don\\'t have permission to access \"http&#58;&#47;&#47;fred&#46;stlouisfed&#46;org&#47;graph&#47;fredgraph&#46;csv&#63;\" on this server.<P>\\nReference&#32;&#35;18&#46;675ed617&#46;1797642004&#46;19300ff0\\n<P>https&#58;&#47;&#47;errors&#46;edgesuite&#46;net&#47;18&#46;675ed617&#46;1797642004&#46;19300ff0</P>\\n</BODY>\\n</HTML>\\n'"
+  ]
+}
